@@ -4,15 +4,28 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f8f5e9">
-  <meta name="description" content="100 brincadeiras educativas para crianças autistas, prontas para fazer em casa. Guia digital com 56 páginas e 10 folhas para imprimir, por R$ 19,90.">
+  <meta name="description" content="Mais momentos juntos, menos dúvidas sobre o que brincar. 100 atividades para crianças autistas, com materiais, passo a passo, adaptações e 10 folhas imprimíveis.">
   <meta property="og:title" content="Brincar para Desenvolver | 100 Brincadeiras Educativas">
-  <meta property="og:description" content="100 brincadeiras educativas e 10 folhas para imprimir. R$ 19,90, pagamento único.">
+  <meta property="og:description" content="Brincadeiras no ritmo da criança: 100 ideias explicadas passo a passo e 10 folhas imprimíveis. R$ 19,90.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="assets/mockup.webp">
   <title>100 Brincadeiras Educativas | Brincar para Desenvolver</title>
   <link rel="preload" as="font" href="assets/jost.woff2" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="assets/mockup.webp">
   <link rel="stylesheet" href="styles.css">
+  <style>
+    .empathy-section{padding:clamp(44px,6vw,84px) 0;background:#f4f0e6;border-bottom:1px solid var(--ds-hair)}
+    .empathy-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(25px,6vw,85px);align-items:start}
+    .empathy-grid h2 span{display:block;color:#246f65;margin-top:8px}
+    .empathy-copy{color:var(--ds-text);font-size:18px;line-height:1.6}
+    .empathy-copy p+p{margin-top:14px}.empathy-copy .cta{margin-top:24px}
+    .faq-section{padding:clamp(46px,6vw,80px) 0}.faq-section h2{margin-bottom:24px}
+    .faq-list{max-width:900px}.faq-list details{border-top:1px solid var(--ds-hair);padding:16px 0}
+    .faq-list details:last-child{border-bottom:1px solid var(--ds-hair)}
+    .faq-list summary{font-size:18px;font-weight:700;cursor:pointer;list-style-position:outside;margin-left:20px}
+    .faq-list p{font-size:17px;color:var(--ds-text);margin:10px 0 0 20px;max-width:720px}
+    @media(max-width:760px){.empathy-grid{grid-template-columns:1fr;gap:18px}.empathy-copy{font-size:16px}.empathy-copy .cta{width:100%;justify-content:space-between}.faq-list summary{font-size:17px}.faq-list p{font-size:15px}}
+  </style>
   <script src="checkout.js" defer></script>
   <script src="app.js" defer></script>
 </head>
@@ -34,12 +47,12 @@
     <section class="hero section-shell" id="inicio" aria-labelledby="hero-title">
       <div class="hero-inner container">
         <div class="hero-copy">
-          <div class="product-meta"><span class="meta-dot"></span> Guia digital · 56 páginas</div>
-          <h1 id="hero-title"><span class="headline-main"><span class="highlight-number">100</span> brincadeiras educativas</span> para crianças autistas, <span class="headline-accent">prontas para fazer em casa!</span></h1>
-          <p class="hero-desc">Transforme o tempo de brincadeira em momentos de aprendizado, diversão e conexão, sem precisar inventar atividades todos os dias.</p>
+          <div class="product-meta"><span class="meta-dot"></span> 100 brincadeiras para crianças autistas</div>
+          <h1 id="hero-title"><span class="headline-main">Mais momentos de conexão com seu filho.</span> <span class="headline-accent">Menos dúvidas sobre o que brincar.</span></h1>
+          <p class="hero-desc">Tenha sempre uma brincadeira à mão para convidar seu filho a explorar, escolher e descobrir junto com você. São 100 atividades explicadas passo a passo, com materiais simples e adaptações para respeitar o ritmo de cada criança.</p>
           <div class="hero-order">
             <div class="price"><small>Por apenas</small><strong>R$ 19,90</strong></div>
-            <button type="button" class="cta buy-button" data-buy><span>Quero as 100 brincadeiras</span><span class="cta-arrow" aria-hidden="true">→</span></button>
+            <button type="button" class="cta buy-button" data-buy><span>Quero brincar com meu filho</span><span class="cta-arrow" aria-hidden="true">→</span></button>
           </div>
           <div class="purchase-details"><span>Pagamento único</span><span>PDF digital</span><span>10 folhas para imprimir</span></div>
         </div>
@@ -53,10 +66,24 @@
       </div>
     </section>
 
+    <section class="empathy-section section-shell" aria-labelledby="empathy-title">
+      <div class="container empathy-grid">
+        <div>
+          <h2 id="empathy-title">Você quer brincar junto. <span>Mas nem sempre sabe por onde começar.</span></h2>
+        </div>
+        <div class="empathy-copy">
+          <p>Depois de um dia cheio, procurar ideias, separar materiais e descobrir o que pode interessar à criança dá trabalho. Às vezes, a vontade de brincar existe — o que falta é uma ideia simples para aquele momento.</p>
+          <p>Foi para facilitar esse começo que nasceu o <strong>Brincar para Desenvolver</strong>. Em vez de uma rotina cheia de cobranças, você encontra convites para brincar: atividades que podem durar poucos minutos, ser repetidas, adaptadas ou deixadas para outro dia.</p>
+          <p><strong>Porque o valor de brincar juntos não está em terminar uma atividade, mas no momento que vocês compartilham.</strong></p>
+          <a class="cta" href="#oferta">Quero ter essas ideias à mão <span class="cta-arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
     <section class="samples container" id="amostra" aria-labelledby="sample-title">
       <div class="section-heading">
-        <h2 id="sample-title">Veja o que vocês poderão <span>brincar juntos!</span></h2>
-        <p>Atividades simples, explicadas passo a passo e adaptáveis ao ritmo de cada criança.</p>
+        <h2 id="sample-title">Imagine os pequenos momentos <span>que vocês podem compartilhar.</span></h2>
+        <p>Uma textura nova que desperta curiosidade. Uma escolha feita com um gesto. Uma cor favorita descoberta juntos. Veja páginas reais do guia e encontre ideias para o dia a dia.</p>
       </div>
       <div class="folio-grid">
         <article class="folio-card tone-teal">
@@ -93,12 +120,12 @@
 
     <section class="benefits-section section-shell" aria-labelledby="benefits-title">
       <div class="container benefit-grid">
-        <h2 id="benefits-title">Menos tempo planejando.<br><span>Mais tempo brincando.</span></h2>
+        <h2 id="benefits-title">Abra o guia, escolha uma atividade <span>e comece a brincar.</span></h2>
         <ul class="benefit-list">
-          <li><i aria-hidden="true">✓</i><span>Tenha 100 ideias de brincadeiras sempre à disposição.</span></li>
-          <li><i aria-hidden="true">✓</i><span>Utilize materiais simples do dia a dia.</span></li>
-          <li><i aria-hidden="true">✓</i><span>Explore cores, formas, movimentos e emoções.</span></li>
-          <li><i aria-hidden="true">✓</i><span>Compartilhe momentos divertidos com seu filho.</span></li>
+          <li><i aria-hidden="true">✓</i><span>Escolha entre 100 atividades em seis categorias: sentidos, atenção, movimento, comunicação, emoções e rotina.</span></li>
+          <li><i aria-hidden="true">✓</i><span>Veja os materiais necessários e separe o que já tem em casa.</span></li>
+          <li><i aria-hidden="true">✓</i><span>Siga três etapas simples, com duração sugerida para facilitar o planejamento.</span></li>
+          <li><i aria-hidden="true">✓</i><span>Adapte a brincadeira aos interesses do seu filho, sem forçar a participação ou exigir resultados.</span></li>
         </ul>
       </div>
     </section>
@@ -106,13 +133,13 @@
     <section class="printables section-shell" id="imprimiveis" aria-labelledby="print-title">
       <div class="container printable-grid">
         <div class="printable-copy">
-          <h2 id="print-title">Você também recebe <span>10 folhas prontas para imprimir!</span></h2>
+          <h2 id="print-title">Além das 100 atividades, <span>10 folhas prontas para imprimir.</span></h2>
           <ul class="print-list">
-            <li>Cartões de comunicação e emoções.</li>
-            <li>Quadros de rotina visual.</li>
-            <li>Jogos de associação e sequências.</li>
-            <li>Exercícios de traçado.</li>
-            <li>Planejador semanal de brincadeiras.</li>
+            <li>Cartões para oferecer escolhas, pedir ajuda, indicar pausas e explorar emoções.</li>
+            <li>Quadros visuais para mostrar o que acontece agora e depois.</li>
+            <li>Jogos de formas, pares e sequências para explorar juntos.</li>
+            <li>Trilhas para seguir com o dedo ou com o lápis.</li>
+            <li>Planejador semanal e folha para registrar preferências.</li>
           </ul>
         </div>
         <div class="printable-media">
@@ -126,16 +153,27 @@
       </div>
     </section>
 
+    <section class="faq-section container" aria-labelledby="faq-title">
+      <h2 id="faq-title">Antes de começar</h2>
+      <div class="faq-list">
+        <details><summary>Preciso comprar materiais especiais?</summary><p>Muitas brincadeiras usam tecidos, papel, lápis, brinquedos e outros objetos comuns. Cada atividade traz a lista de materiais e uma adaptação possível.</p></details>
+        <details><summary>E se meu filho não quiser participar?</summary><p>Tudo bem. O guia propõe respeitar os interesses e as escolhas da criança. Observar, adaptar, fazer uma pausa ou encerrar a brincadeira também são opções.</p></details>
+        <details><summary>Preciso seguir as 100 brincadeiras na ordem?</summary><p>Não. Escolha a categoria e a atividade que combinam com o momento de vocês. Pode repetir as favoritas quantas vezes quiser.</p></details>
+        <details><summary>O que recebo pela compra?</summary><p>Um guia digital em PDF de 56 páginas, com 100 brincadeiras explicadas e 10 folhas imprimíveis. O pagamento de R$ 19,90 é único.</p></details>
+        <details><summary>O material substitui acompanhamento profissional?</summary><p>Não. É um recurso educativo complementar para famílias e cuidadores, não um tratamento. As atividades devem ser adaptadas e supervisionadas por um adulto.</p></details>
+      </div>
+    </section>
+
     <section class="final section-shell" id="oferta" aria-labelledby="offer-title">
       <div class="container final-inner">
         <div class="final-image">
           <img src="assets/mockup.webp" width="960" height="1171" alt="Mockup do e-book de brincadeiras educativas." loading="lazy">
         </div>
         <div class="final-copy">
-          <h2 id="offer-title">Comece a brincar <span>hoje mesmo!</span></h2>
-          <p>Receba o e-book completo com 56 páginas, 100 brincadeiras educativas e 10 folhas imprimíveis.</p>
+          <h2 id="offer-title">O próximo momento de carinho <span>pode começar com uma brincadeira.</span></h2>
+          <p>Você não precisa planejar tudo do zero. Tenha 56 páginas com 100 atividades e 10 folhas imprimíveis para escolher uma brincadeira sempre que surgir um momento juntos.</p>
           <div class="final-price"><small>Apenas</small><strong>R$ 19,90</strong></div>
-          <button type="button" class="cta buy-button" data-buy><span>Quero meu kit completo</span><span class="cta-arrow" aria-hidden="true">→</span></button>
+          <button type="button" class="cta buy-button" data-buy><span>Quero receber o guia completo</span><span class="cta-arrow" aria-hidden="true">→</span></button>
           <div class="purchase-details"><span>Pagamento único</span><span>Entrega digital em PDF</span></div>
         </div>
       </div>
@@ -149,7 +187,7 @@
 
   <div class="sticky-buy" aria-label="Oferta" hidden>
     <div><small>Pagamento único</small><strong>R$ 19,90</strong></div>
-    <button type="button" class="cta" data-buy>Quero meu kit <span aria-hidden="true">→</span></button>
+    <button type="button" class="cta" data-buy>Quero o guia <span aria-hidden="true">→</span></button>
   </div>
 
   <dialog class="preview-dialog" id="preview-dialog" aria-labelledby="preview-title">
