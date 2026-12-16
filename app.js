@@ -29,7 +29,31 @@
     button.addEventListener('click', () => {
       const url = window.BRINCAR_CHECKOUT_URL;
       try {
-        if (url && new URL(url).protocol === 'https:') { window.location.assign(url); return; }
+        if (url) {
+          const destination = new URL(url);
+          if (destination.protocol === 'https:') {
+            // Campaign attribution only: no Meta Pixel, personal identifiers,
+            // free-text search terms, health details, or click identifiers.
+            if (destination.hostname === 'pay.kiwify.com.br') {
+              const incoming = new URLSearchParams(window.location.search);
+              const source = incoming.get('utm_source');
+              const medium = incoming.get('utm_medium');
+              if (source && /^(facebook|instagram|meta|fb|ig)$/i.test(source)) {
+                destination.searchParams.set('utm_source', source.toLowerCase());
+                if (medium && /^(paid_social|cpc|paid)$/i.test(medium)) {
+                  destination.searchParams.set('utm_medium', medium.toLowerCase());
+                }
+                for (const key of ['utm_campaign', 'utm_content', 'utm_term']) {
+                  const value = incoming.get(key);
+                  // Accept only numeric campaign/ad/ad-set IDs, not arbitrary text.
+                  if (value && /^\d{1,24}$/.test(value)) destination.searchParams.set(key, value);
+                }
+              }
+            }
+            window.location.assign(destination.href);
+            return;
+          }
+        }
       } catch (_) { /* not configured */ }
       showDialog(checkout, button);
     });
