@@ -32,8 +32,8 @@
         if (url) {
           const destination = new URL(url);
           if (destination.protocol === 'https:') {
-            // Campaign attribution only: no Meta Pixel, personal identifiers,
-            // free-text search terms, health details, or click identifiers.
+            // Preserve only whitelisted campaign attribution; never append personal
+            // identifiers, free-text terms, health details, or click identifiers.
             if (destination.hostname === 'pay.kiwify.com.br') {
               const incoming = new URLSearchParams(window.location.search);
               const source = incoming.get('utm_source');
@@ -50,7 +50,18 @@
                 }
               }
             }
-            window.location.assign(destination.href);
+            const goToCheckout = () => window.location.assign(destination.href);
+            if (typeof window.fbq === 'function') {
+              try {
+                // Minimal checkout-start event: value/currency only, no user or health data.
+                window.fbq('track', 'InitiateCheckout', {value: 19.90, currency: 'BRL'});
+                window.setTimeout(goToCheckout, 300);
+              } catch (_) {
+                goToCheckout();
+              }
+            } else {
+              goToCheckout();
+            }
             return;
           }
         }
