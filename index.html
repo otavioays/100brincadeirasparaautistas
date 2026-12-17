@@ -27,6 +27,18 @@
     .faq-list p{font-size:17px;color:var(--ds-text);margin:10px 0 0 20px;max-width:720px}
     @media(max-width:760px){.empathy-grid{grid-template-columns:1fr;gap:18px}.empathy-copy{font-size:16px}.empathy-copy .cta{width:100%;justify-content:space-between}.faq-list summary{font-size:17px}.faq-list p{font-size:15px}.section-cta{margin-top:22px;padding-inline:18px}.section-cta .cta{width:100%;justify-content:space-between}}
   </style>
+  <script>
+    // Meta Pixel: explicit PageView and checkout-start events only.
+    // Automatic configuration and user-provided matching data are disabled.
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}
+    (window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('set','autoConfig',false,'1690888605835002');
+    fbq('init','1690888605835002');
+    fbq('track','PageView');
+  </script>
   <script src="checkout.js" defer></script>
   <script src="app.js" defer></script>
 </head>
